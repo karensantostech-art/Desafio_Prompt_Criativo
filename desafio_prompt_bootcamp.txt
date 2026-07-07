@@ -1,0 +1,51 @@
+PASSO 1 - Defina a intenção
+
+Quero que a IA analise os comentários de clientes bancários para identificar reclamações, elogios e pontos de melhoria sobre o atendimento por parte do banco
+
+O resultado será usado por um equpe responsável por avaliar a experiência do cliente para apoiar aprimoramentos e melhorias nos canais de atendimento ao cliente e no aplicativo do banco.
+
+A entrega deve conter um resumo executivo e também um tabela com os temas mais recorrentes dos comentários dos clientes, trazendo exemplos de comentários e também recomendações práticas de melhora.
+
+O resultado será considerado bom se for bem organizado, de bom entendimento, baseado nos comentários concedidos e focado no que deve ser feito.
+
+PASSO 2 - Adicione contexto e restrições
+
+Contexto: Estou trabalhando com feedbacks de clientes bancários relacionados ao aplicativo e atendimento por chat.
+
+Dados disponíveis: A base contém os comentários e as datas em que foram feitos, o meio de atendimento, o assunto em questão o nível de satisfação do atendimento de 1 a 5.
+
+Critérios de análise: A IA deve classificar os feedbacks por temas, sentimento do cliente, urgência, e quão impactante é para a experiência do cliente.
+
+Cuidados e restrições:
+
+Use apenas os dados fornecidos.
+Não invente números, causas ou conclusões.
+Não exponha dados pessoais ou sensíveis.
+Se houver informação insuficiente, indique a limitação.
+Use linguagem simples, direta, com foco na tomada de decisão.
+
+PASSO 3 - Una as peças e refine
+
+Atue como um analista de dados e experiência de clientes de um banco.
+
+Sua tarefa é analisar os comentários dos clientes sobre o aplicativo do banco e o atendimento por chat para identificar os principais temas dos comentários, o que os clientes acham e o que pode ser melhorado.
+
+Contexto: A análise vai ser feita por uma equipe de experiência do cliente, com foco na melhoria dos canais digitais e na diminuição dos problemas quanto ao atendimento O objetivo é transformar os comentários em insights claros úteis e aplicáveis
+
+Dados disponíveis: A análise será feita com base nos comentários fornecidos, contendo as seguintes informações: data, meio de atendimento, o feedback do cliente, o assunto e a nota de satisfação de 1 a 5.
+
+Instruções de análise:
+
+Classifique os feedbacks por temas, sentimento do cliente, urgência, e quão impactante é para a experiência do cliente.
+Identifique os principais padrões, problemas, elogios e oportunidades.
+Aponte evidências nos dados fornecidos.
+Sugira ações práticas para a equipe de experiência do cliente e a equipe responsável pelos canais digitais.
+Formato da resposta: Deve ser um resumo de até 5 linhas, uma tabela trazendo o tema, sentimentos do cliente, ação recomendada, e uma lista final com as 3 prioridades a serem desenvolvidas.
+
+Restrições:
+
+Use apenas os dados fornecidos.
+Não invente números, causas ou conclusões.
+Não exponha dados pessoais ou sensíveis.
+Informe limitações quando os dados não forem suficientes.
+Use linguagem simples, direta, com foco na tomada de decisão.
